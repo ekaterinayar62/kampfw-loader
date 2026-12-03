@@ -1,0 +1,17 @@
+/build/
+/out/
+/.vs/
+/CMakeUserPresets.json
+*.user
+*.suo
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
+*.ilk
+*.log
+settings.ini
+imgui.ini
+Thumbs.db
+.DS_Store
