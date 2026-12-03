@@ -5,11 +5,13 @@ A standalone C++17 desktop interface showcase built with Dear ImGui, Win32 and D
 ## Video showcase
 
 <div align="center">
-  <a href="docs/videos/kampf-review.mp4"><img src="docs/videos/poster.jpg" width="100%" alt="Watch the KAMPFW loader showcase" /></a>
+  <a href="https://ekaterinayar62.github.io/kampfw-loader/"><img src="docs/videos/poster.jpg" width="100%" alt="Watch the KAMPFW loader showcase" /></a>
   <br />
-  <a href="docs/videos/kampf-review.mp4"><b>Watch KAMPFW — full video review</b></a>
+  <a href="https://ekaterinayar62.github.io/kampfw-loader/"><b>Watch KAMPFW — full video review</b></a>
   <br />
   <sub>Original review · 1080p / 60 FPS · 45.5 seconds</sub>
+  <br />
+  <a href="https://github.com/ekaterinayar62/kampfw-loader/raw/refs/heads/main/docs/videos/kampf-review.mp4">Download original MP4</a>
 </div>
 
 ## Interface preview
