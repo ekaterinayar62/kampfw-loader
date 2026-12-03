@@ -2,6 +2,8 @@
 
 A standalone C++17 desktop interface showcase built with Dear ImGui, Win32 and Direct3D 11.
 
+**If you liked this, pls give it a STAR!**
+
 ## Video showcase
 
 <div align="center">
